@@ -4,8 +4,7 @@ Here is how to parse an X12/997 message (the source is in example/parse.rb):
 
   require 'x12'
 
-  # Read message definition and create an actual parser
-  # by compiling the XML file
+  # Read message definition and create an actual parser by compiling the XML file
   parser = X12::Parser.new('misc/997.xml')
 
   # Define a test message to parse
@@ -17,20 +16,16 @@ Here is how to parse an X12/997 message (the source is in example/parse.rb):
   # Parse the message
   r = parser.parse('997', m997)
 
-  # Access components of the message as desired
-
-  # Whole ST segment: -> ST*997*2878~
+  # Access components of the message as desired.  Whole ST segment: -> ST*997*2878~
   puts r.ST
 
   # One filed, Group Control Number of AK1 -> 293328532
   puts r.AK1.GroupControlNumber
 
-  # Individual loop, namely, third L1010 sub-loop of
-  # L1000 loop: -> AK3*NM1*8*L1010_2*8~AK4*2:0*66*1~
+  # Individual loop, namely, third L1010 sub-loop of L1000 loop: -> AK3*NM1*8*L1010_2*8~AK4*2:0*66*1~
   puts r.L1000.L1010[2]
 
-  # First encounter of Data Element Reference Number of the
-  # first L1010 sub-loop of L1000 loop -> 66
+  # First encounter of Data Element Reference Number of the first L1010 sub-loop of L1000 loop -> 66
   puts r.L1000.L1010.AK4.DataElementReferenceNumber
 
   #Number of L1010 sub-loops in L1000 loop -> 3
