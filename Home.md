@@ -1,4 +1,4 @@
 Welcome to the x12 wiki!
 
-
+[Documentation](https://github.com/mjpete3/x12/wiki/Documentation)
 [Generating X12 Message](https://github.com/mjpete3/x12/wiki/Generating)
