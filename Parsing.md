@@ -29,10 +29,10 @@ Here is how to parse an X12/997 message (the source is in example/parse.rb):
   # L1000 loop: -> AK3*NM1*8*L1010_2*8~AK4*2:0*66*1~
   puts r.L1000.L1010[2]
 
-  /# First encounter of Data Element Reference Number of the
-  /# first L1010 sub-loop of L1000 loop -> 66
+  # First encounter of Data Element Reference Number of the
+  # first L1010 sub-loop of L1000 loop -> 66
   puts r.L1000.L1010.AK4.DataElementReferenceNumber
 
-  /#Number of L1010 sub-loops in L1000 loop -> 3
+  #Number of L1010 sub-loops in L1000 loop -> 3
   puts r.L1000.L1010.size
 
