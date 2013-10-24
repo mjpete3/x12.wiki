@@ -10,3 +10,6 @@ Welcome to the x12 wiki!
 
 Transactions are continually added as requests come in.
 [Supported Transactions](https://github.com/mjpete3/x12/wiki/Transactions)
+
+
+[Planned Enhancements](https://github.com/mjpete3/x12/wiki/Planned-Enhancements)
