@@ -6,6 +6,8 @@
 
 * Add Rails-like standard functions with the appropriate behavior (blank?, size, count, length...)  Will keep the current methods such as has_content? for backwards compatibility
 
+* Revamp the error trapping & reporting to raise more comprehensive error messages.
+
 * Keep the recursion for the loops, however restructure the code to be more readable and less recursion elsewhere.
 
 * In Parsing, add checks to ensure proper loops / sub-loops are created.
