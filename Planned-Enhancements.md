@@ -13,3 +13,22 @@
 * In Parsing, add checks to ensure proper loops / sub-loops are created.
 
 
+## Accessors
+Planned accessors to be added:
+* each - iterate through loops and repetitions of segments; already implemented.  Will remain in new implementation
+
+* size - depending on the object, size will return different values.  On a message size will return the total number of segments included.  On a Loop, it will return the total number of loop iterations.  On a specific loop it will return the number of segments.  On a root segment it will return the number of instances of that segment type. On a specific segment it will return the number of fields. On a composite it will return the number of fields.
+
+* length - return the length of the data inside a field.
+
+* count - this will function exactly like size.
+
+* blank? - will return true if the loop, segment, composite, field is empty.
+
+* dup or duplicate - will create another iteration of a loop or segment.
+
+* to_s - will convert the data in a field to a string
+
+* to_i - will convert the data in a field to an integer
+
+* to_d - will ocnvert the data in a field to a decimal
