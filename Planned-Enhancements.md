@@ -1,0 +1,8 @@
+* The /misc directory is combersome.  Split out the message xml files into a /messages directory.
+* Incorporate a new naming schema for the message xml files {transaction identifier}_{major ver}{minor ver}.  The minor verison would be optional.  Example: a helathc care 837p message xml file would be name 837p_4010 or 837p_4010X098.
+* Add Composite methods for accessing and setting.
+* Add Rails-like standard functions with the appropriate behavior (blank?, size, count, length...)  Will keep the current methods such as has_content? for backwards compatibility
+* Keep the recursion for the loops, however restructure the code to be more readable and less recursion elsewhere.
+* In Parsing, add checks to ensure proper loops / sub-loops are created.
+
+
