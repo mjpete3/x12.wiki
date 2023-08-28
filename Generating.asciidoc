@@ -6,7 +6,7 @@ Here is how to perform a reverse operation and generate a well-formed 997 messag
 
   # Read message definition and create an actual parser
   # by compiling .d12 file
-  parser = X12::Parser.new('misc/997.xml')
+  parser = X12::Parser.new('997.xml')
 
   # Make a new 997 message
   r = parser.factory('997')
